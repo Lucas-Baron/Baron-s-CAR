@@ -1,0 +1,6 @@
+{
+  "name": "Baron's Car - Assistente de RH",
+  "description": "Chatbot de RH para responder dúvidas sobre o Manual e Regulamento Interno da empresa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
